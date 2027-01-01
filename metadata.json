@@ -1,0 +1,6 @@
+{
+  "name": "YEarth",
+  "description": "YEarth — خرائط التضاريس والمساحة ثلاثية الأبعاد، الكاش والأوفلاين وتحليل الارتفاعات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
